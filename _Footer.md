@@ -1,1 +1,1 @@
-_A College of Engineering, Pune project done under Instrumentation & Control Department_
+_A project done under Instrumentation & Control Department of College of Engineering, Pune (COEP)_
